@@ -169,6 +169,7 @@ const TRANSLATIONS = {
     nav_amenities: 'সুযোগ-সুবিধা',
     nav_plans: 'ফ্লোর প্ল্যান',
     nav_housing: 'আঁটি মডেল টাউন',
+    nav_dev_blog: 'উন্নয়ন খবর',
     nav_location: 'লোকেশন ও ম্যাপ',
     nav_calculator: 'কিস্তি ক্যালকুলেটর',
     nav_contact: 'যোগাযোগ',
@@ -221,8 +222,8 @@ const TRANSLATIONS = {
     spec_total_val: '৬০ টি',
     spec_total_sub: '৩ বেড ও ৩ বাথ লাক্সারি',
     spec_roads_title: 'প্লটের রাস্তা',
-    spec_roads_val: "২০' ও ৩০' ফিট",
-    spec_roads_sub: 'L-Shaped কর্নার প্লট',
+    spec_roads_val: "২০' ও ৩০' ফিট রাস্তা",
+    spec_roads_sub: "উভয়পাশে ২০' ডেড-এন্ড ও পূর্বে ৩০' এভিনিউ",
     spec_power_title: 'কমন সার্ভিস',
     spec_power_val: '২৪/৭ বিদ্যুৎ',
     spec_power_sub: 'সোলার + সাবস্টেশন + জেনারেটর',
@@ -475,7 +476,20 @@ const TRANSLATIONS = {
     video_3_desc: 'নতুন প্রজেক্ট আপডেট, নির্মাণ অগ্রগতি ও ভিডিও দেখতে আমাদের অফিসিয়াল চ্যানেলটি এখনই সাবস্ক্রাইব করে রাখুন।',
     btn_play_now: 'প্লে করুন',
     btn_watch_yt: 'ইউটিউবে দেখুন',
-    btn_subscribe_yt: 'চ্যানেলে সাবস্ক্রাইব করুন'
+    btn_subscribe_yt: 'চ্যানেলে সাবস্ক্রাইব করুন',
+    tip_booking_btn: 'বুকিং বা সাইট ভিজিট ফর্ম',
+    dev_blog_subbadge: 'মেগা প্রজেক্ট ও আঞ্চলিক উন্নয়ন',
+    dev_blog_heading: 'আঁটি মডেল টাউন ও কেরানীগঞ্জ মেগা উন্নয়ন পরিকল্পনা ও সংবাদ ব্লগ',
+    dev_blog_lead: 'জাতীয় গৃহায়ন কর্তৃপক্ষের ৩,০০০ একরের নতুন "সেকেন্ডারি টাউন", ঢাকা ওয়েস্টার্ন বাইপাস এক্সপ্রেসওয়ে ও বসিলা-আঁটি চার লেন স্মার্ট করিডোর—প্রকল্পকে ঘিরে সরকারি মহাপরিকল্পনা।',
+    btn_read_more: 'বিস্তারিত পড়ুন',
+    art_1_title: "ঢাকার চাপ কমাতে কেরানীগঞ্জের আঁটিতে ৩,০০০ একরে পরিকল্পিত 'সেকেন্ডারি টাউন'",
+    art_1_excerpt: 'রাজধানী ঢাকার মূল শহরের ওপর অতিরিক্ত জনসংখ্যার চাপ কমাতে জাতীয় গৃহায়ন কর্তৃপক্ষ কেরানীগঞ্জের আঁটি অঞ্চলে ৩,০০০ একর জমিতে বিশ্বমানের নাগরিক সুবিধাসম্পন্ন পরিবেশবান্ধব আধুনিক সেকেন্ডারি টাউন গড়ে তুলছে।',
+    art_2_title: "আঁটি বাজারের ওপর দিয়ে তৈরি হচ্ছে আধুনিক 'ঢাকা ওয়েস্টার্ন বাইপাস এক্সপ্রেসওয়ে'",
+    art_2_excerpt: 'সাভার আমিনবাজার থেকে কেরানীগঞ্জ হয়ে ঢাকা-মাওয়া পদ্মা সেতু এক্সপ্রেসওয়েকে সংযুক্ত করতে আঁটি বাজারের ওপর দিয়ে নির্মিত হচ্ছে ঢাকা ওয়েস্টার্ন বাইপাস। ফলে ঢাকার ভেতর না ঢুকেই যেকোনো প্রান্তে দ্রুত পৌঁছানো যাবে।',
+    art_3_title: 'মোহাম্মদপুর-বসিলা-আঁটি চার লেন করিডোর: দ্রুতগামী ও যানজটমুক্ত যোগাযোগ',
+    art_3_excerpt: 'বসিলা গার্ডেন সিটির ৪০ ফুট সংযোগ সড়ক ও চার লেন করিডোর সরাসরি আঁটি মডেল টাউনের সাথে সংযুক্ত। ধানমন্ডি ও মোহাম্মদপুর থেকে মাত্র ১০ মিনিটে কোনো ট্রাফিক জ্যাম ছাড়াই সরাসরি নিজ ঠিকানায় পৌঁছানোর অনন্য সুবিধা।',
+    art_4_title: '১৮০ কাঠায় সুবিশাল সেন্ট্রাল স্পোর্টস জোন ও ৩০০ কাঠায় কমার্শিয়াল হাব',
+    art_4_excerpt: 'আঁটি মডেল টাউনে শিশুদের খেলাধুলার জন্য ১৮০ কাঠা খেলার মাঠ, আন্তর্জাতিক মানের সেন্ট্রাল মসজিদ, ৩০০ কাঠার কমার্শিয়াল এরিয়া এবং বুড়িগঙ্গা রিভারভিউ গ্রিন ড্রাইভওয়ে সমন্বয়ে স্বয়ংসম্পূর্ণ টাউনশিপ।'
   },
   en: {
     announcement_badge: 'Pre-Booking Ongoing',
@@ -486,6 +500,7 @@ const TRANSLATIONS = {
     nav_amenities: 'Amenities',
     nav_plans: 'Floor Plans',
     nav_housing: 'Ati Model Town',
+    nav_dev_blog: 'Mega Developments',
     nav_location: 'Location & Map',
     nav_calculator: 'Cost Calculator',
     nav_contact: 'Contact',
@@ -539,7 +554,7 @@ const TRANSLATIONS = {
     spec_total_sub: '3 Bed & 3 Bath Luxury',
     spec_roads_title: 'Adjoining Roads',
     spec_roads_val: "20' & 30' Roads",
-    spec_roads_sub: 'L-Shaped Corner Plot',
+    spec_roads_sub: "20' Dead-end Roads North/South & 30' Avenue East",
     spec_power_title: 'Power Backup',
     spec_power_val: '24/7 Power Supply',
     spec_power_sub: 'Solar + Substation + Gen',
@@ -792,7 +807,20 @@ const TRANSLATIONS = {
     video_3_desc: 'Subscribe to our official YouTube channel for regular construction updates and video tours.',
     btn_play_now: 'Play Video',
     btn_watch_yt: 'Watch on YouTube',
-    btn_subscribe_yt: 'Subscribe on YouTube'
+    btn_subscribe_yt: 'Subscribe on YouTube',
+    tip_booking_btn: 'Book Visit Form',
+    dev_blog_subbadge: 'Mega Projects & Regional Infrastructure',
+    dev_blog_heading: 'Ati Model Town & Keraniganj Mega Infrastructure & News Blog',
+    dev_blog_lead: 'National Housing Authority 3,000-acre Secondary Town, Dhaka Western Bypass Expressway, and 4-lane smart corridors surrounding our project.',
+    btn_read_more: 'Read Details',
+    art_1_title: "3,000-Acre Secondary Town Planned in Keraniganj Ati to Decongest Dhaka",
+    art_1_excerpt: 'To reduce extreme population density in central Dhaka, National Housing Authority is developing an eco-friendly modern Secondary Town spanning 3,000 acres in Keraniganj Ati with world-class civic amenities.',
+    art_2_title: "Modern Dhaka Western Bypass Expressway Passing Over Ati Bazaar",
+    art_2_excerpt: 'Connecting Savar Aminbazar to Keraniganj and the Dhaka-Mawa Padma Bridge Expressway via Ati Bazaar, enabling swift signal-free regional travel without entering city gridlock.',
+    art_3_title: 'Mohammadpur-Bosila-Ati 4-Lane Smart Connectivity Corridor',
+    art_3_excerpt: 'Bosila Garden City 40ft link road and 4-lane artery directly link Ati Model Town to Dhanmondi and Mohammadpur within an effortless 10-12 minute commute.',
+    art_4_title: '180 Katha Central Sports Zone & 300 Katha Commercial Hub',
+    art_4_excerpt: 'Self-sufficient master-planned green township featuring an expansive 180 katha sports park, central mosque, 300 katha commercial district, and scenic Buriganga riverview driveway.'
   }
 };
 
@@ -803,6 +831,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initLanguageToggle();
   initNavigation();
   initVideoCarousel();
+  initDevCarousel();
+  initArticleModal();
+  initFloatingBookingButton();
   initFloorPlanExplorer();
   initAmenitiesTabs();
   initCostCalculator();
@@ -923,13 +954,24 @@ function initNavigation() {
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const navMenu = document.getElementById('navMenu');
 
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      navbar.classList.add('scrolled');
+  function handleNavbarScroll() {
+    if (window.scrollY > 45) {
+      if (navbar && !navbar.classList.contains('is-fixed')) {
+        navbar.classList.add('is-fixed');
+        navbar.classList.add('scrolled');
+        document.body.style.paddingTop = navbar.offsetHeight + 'px';
+      }
     } else {
-      navbar.classList.remove('scrolled');
+      if (navbar && navbar.classList.contains('is-fixed')) {
+        navbar.classList.remove('is-fixed');
+        navbar.classList.remove('scrolled');
+        document.body.style.paddingTop = '0px';
+      }
     }
-  });
+  }
+
+  window.addEventListener('scroll', handleNavbarScroll, { passive: true });
+  handleNavbarScroll();
 
   mobileMenuBtn.addEventListener('click', (e) => {
     e.stopPropagation();
@@ -1471,4 +1513,251 @@ function initVideoCarousel() {
       closeVideoModal();
     }
   });
+}
+
+// --- 15. REGIONAL DEVELOPMENT ARTICLES DATA & MODAL ---
+const DEV_ARTICLES_DATA = {
+  'article-secondary-town': {
+    badgeBn: 'মেগা টাউনশিপ মাস্টারপ্ল্যান',
+    badgeEn: 'Mega Township Masterplan',
+    sourceBn: 'উৎস: জাতীয় গৃহায়ন কর্তৃপক্ষ (NHA) ও রাজউক',
+    sourceEn: 'Source: National Housing Authority & RAJUK',
+    categoryBn: 'ক্যাটাগরি: ঢাকার পরিকল্পিত সেকেন্ডারি টাউন',
+    categoryEn: 'Category: Planned Secondary City',
+    titleBn: "ঢাকার চাপ কমাতে কেরানীগঞ্জের আঁটি সংলগ্ন ৩,০০০ একরে গড়ে উঠছে পরিকল্পিত 'সেকেন্ডারি টাউন'",
+    titleEn: '3,000-Acre Secondary Town Planned in Keraniganj Ati to Decongest Central Dhaka',
+    contentBn: `
+      <p>রাজধানী ঢাকার মূল শহরের ওপর চরম জনসংখ্যার চাপ হ্রাস এবং টেকসই বিকেন্দ্রীকরণের লক্ষ্যে জাতীয় গৃহায়ন কর্তৃপক্ষ ও রাজউকের মহাপরিকল্পনায় কেরানীগঞ্জের আঁটি অঞ্চলে গড়ে উঠছে প্রায় ৩,০০০ একরের আধুনিক <strong>"সেকেন্ডারি টাউন"</strong>।</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-circle-info"></i> সরকারি মহাপরিকল্পনা অনুসারে এই নতুন স্যাটেলাইট সিটিতে থাকবে আন্তর্জাতিক মানের নাগরিক অবকাঠামো, যা মূল ঢাকার বিকল্প সুপরিকল্পিত আবাসন হাব হিসেবে কাজ করবে।
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">প্রকল্পের মূল সুবিধাসমূহ ও ভবিষ্যৎ রূপরেখা:</h4>
+      <ul>
+        <li><strong>প্রশস্ত সড়ক নেটওয়ার্ক:</strong> ৮০ ফুট থেকে ১২০ ফুট পর্যন্ত সুপ্রশস্ত এক্সপ্রেস এভিনিউ যা সরাসরি ওয়েস্টার্ন বাইপাস ও ঢাকা সেন্ট্রালের সাথে যুক্ত।</li>
+        <li><strong>পরিবেশবান্ধব জলাশয় ও লেকভিউ পার্ক:</strong> পরিকল্পিত ড্রেনেজ, সুদৃশ্য কৃত্রিম লেক ও সবুজ রিভারভিউ ওয়াকওয়ে।</li>
+        <li><strong>সেন্ট্রাল বিজনেস ডিস্ট্রিক্ট (CBD):</strong> আধুনিক বাণিজ্যিক কেন্দ্র, আইটি পার্ক, ব্যাংক ও ফাইন্যান্সিয়াল ইনস্টিটিউশন।</li>
+        <li><strong>শিক্ষা ও স্বাস্থ্য জোন:</strong> নামকরা বিশ্ববিদ্যালয় ক্যাম্পাস, ক্যাডেট একাডেমি এবং ৫০০ শয্যাবিশিষ্ট মাল্টি-স্পেশালিটি হাসপাতাল।</li>
+      </ul>
+      <p>সুকুন প্যালেস আঁটি মডেল টাউনের কেন্দ্রবিন্দুতে অবস্থিত হওয়ায় সেকেন্ডারি টাউনের সকল আধুনিক নাগরিক সুবিধা ও অর্থনৈতিক প্রবৃদ্ধির সরাসরি সুফল ভোগ করবেন এই প্রকল্পের ফ্ল্যাট মালিকগণ।</p>
+    `,
+    contentEn: `
+      <p>To reduce severe urban congestion in central Dhaka, the National Housing Authority (NHA) in collaboration with RAJUK has initiated the masterplan for a comprehensive 3,000-acre <strong>"Secondary Town"</strong> at Keraniganj Ati.</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-circle-info"></i> Designed as a self-sustaining smart satellite city with modern civic infrastructure serving as a prime residential haven.
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">Key Infrastructure Highlights:</h4>
+      <ul>
+        <li><strong>Wide Arterial Avenues:</strong> 80ft to 120ft grand avenues connecting directly to Dhaka Western Bypass.</li>
+        <li><strong>Eco Lake & Green Walkways:</strong> Engineered water drainage, scenic retention lakes, and continuous walking trails.</li>
+        <li><strong>Central Business District (CBD):</strong> Commercial centers, technology hubs, and corporate offices.</li>
+        <li><strong>Civic Amenities:</strong> Reputed academic institutions and a specialized 500-bed healthcare hospital.</li>
+      </ul>
+      <p>Located in the heart of Ati Model Town, Sukoon Palace residents will enjoy immediate capital appreciation and seamless access to this secondary metropolis.</p>
+    `
+  },
+  'article-western-bypass': {
+    badgeBn: 'যোগাযোগ ও এক্সপ্রেসওয়ে',
+    badgeEn: 'Expressway & Connectivity',
+    sourceBn: 'উৎস: ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ (DTCA) ও সওজ',
+    sourceEn: 'Source: DTCA & RHD Masterplan',
+    categoryBn: 'ক্যাটাগরি: ঢাকা ওয়েস্টার্ন বাইপাস এক্সপ্রেসওয়ে',
+    categoryEn: 'Category: Dhaka Western Bypass Corridor',
+    titleBn: "আঁটি বাজারের ওপর দিয়ে তৈরি হচ্ছে আধুনিক 'ঢাকা ওয়েস্টার্ন বাইপাস এক্সপ্রেসওয়ে'",
+    titleEn: 'Modern Dhaka Western Bypass Expressway Passing Over Ati Bazaar',
+    contentBn: `
+      <p>ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ (DTCA) প্রণীত স্ট্র্যাটেজিক ট্রান্সপোর্ট প্ল্যান (RSTP)-এর আওতায় সাভার-আমিনবাজার থেকে কেরানীগঞ্জের আঁটি বাজার হয়ে ঢাকা-মাওয়া পদ্মা সেতু এক্সপ্রেসওয়েকে সংযুক্ত করতে নির্মিত হচ্ছে <strong>ঢাকা ওয়েস্টার্ন বাইপাস এক্সপ্রেসওয়ে</strong>।</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-route"></i> এই এক্সপ্রেসওয়ের ফলে উত্তরা, সাভার, গাবতলী ও দক্ষিণবঙ্গের যানবাহন ঢাকার অভ্যন্তরে প্রবেশ না করেই আঁটি বাজারের সংযোগ দিয়ে সিগন্যালমুক্তভাবে যাতায়াত করতে পারবে।
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">যোগাযোগে বৈপ্লবিক সুবিধা:</h4>
+      <ul>
+        <li><strong>দ্রুততম পদ্মা সেতু কানেক্টিভিটি:</strong> আঁটি মডেল টাউন থেকে মাত্র ১৫ মিনিটে ঢাকা-মাওয়া মহাসড়কে পৌঁছানো সম্ভব।</li>
+        <li><strong>আমিনবাজার-গাবতলী লিংক:</strong> মাত্র ১০-১২ মিনিটে আমিনবাজার হয়ে উত্তরার সাথে সংযোগ।</li>
+        <li><strong>জিরো ট্রাফিক জ্যাম:</strong> এলিভেটেড ও মাল্টি-লেন গ্রেড ডিজাইনের কারণে ট্রাফিক জ্যামের কোনো সুযোগ থাকবে না।</li>
+      </ul>
+      <p>এই মেগা বাইপাসের সংযোগ আঁটি অঞ্চলকে সমগ্র দক্ষিণ ও পশ্চিম ঢাকার সবচেয়ে গুরুত্বপূর্ণ পরিবহন জংশনে রূপান্তরিত করছে।</p>
+    `,
+    contentEn: `
+      <p>Under the Revised Strategic Transport Plan (RSTP) by DTCA, the <strong>Dhaka Western Bypass Expressway</strong> is being established connecting Savar Aminbazar through Ati Bazaar directly to the Dhaka-Mawa Padma Bridge Expressway.</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-route"></i> Regional traffic from Uttara, Savar, and Southern Bangladesh will bypass inner-city bottlenecks seamlessly via this corridor.
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">Transportation Advantages:</h4>
+      <ul>
+        <li><strong>Swift Padma Bridge Access:</strong> Reach the Dhaka-Mawa Expressway within 15 minutes from Ati Model Town.</li>
+        <li><strong>Aminbazar-Gabtoli Link:</strong> Direct connection to Savar and Northern Dhaka within 10-12 minutes.</li>
+        <li><strong>Zero Congestion:</strong> Signal-free elevated flyover and multi-lane express lanes ensure non-stop transit.</li>
+      </ul>
+      <p>This landmark transit corridor positions Ati as a premier strategic nexus of Greater Dhaka.</p>
+    `
+  },
+  'article-bosila-corridor': {
+    badgeBn: 'স্মার্ট কানেক্টিভিটি হাব',
+    badgeEn: 'Smart Urban Connectivity',
+    sourceBn: 'উৎস: সড়ক ও জনপথ অধিদপ্তর ও রাজউক',
+    sourceEn: 'Source: RHD & Bosila Masterplan',
+    categoryBn: 'ক্যাটাগরি: মোহাম্মদপুর-বসিলা-আঁটি করিডোর',
+    categoryEn: 'Category: Mohammadpur-Bosila Corridor',
+    titleBn: 'মোহাম্মদপুর-বসিলা-আঁটি চার লেন করিডোর: দ্রুতগামী ও যানজটমুক্ত যোগাযোগ',
+    titleEn: 'Mohammadpur-Bosila-Ati 4-Lane Smart Connectivity Corridor',
+    contentBn: `
+      <p>বসিলা ব্রিজ এবং বসিলা গার্ডেন সিটির ৪০ ফুট প্রশস্ত মেইন রোড সরাসরি আঁটি মডেল টাউনের সাথে সংযুক্ত থাকায় ধানমন্ডি ও মোহাম্মদপুর এখন সুকুন প্যালেসের ঘরের আঙিনায়।</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-clock"></i> মোহাম্মদপুর রিং রোড বা সাতমসজিদ রোড থেকে গাড়ি চালিয়ে মাত্র ১০ থেকে ১২ মিনিটে পৌঁছানো যায় আঁটি মডেল টাউনে।
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">করিডোরের উল্লেখযোগ্য বৈশিষ্ট্য:</h4>
+      <ul>
+        <li><strong>চার লেনের এক্সপ্রেস সড়ক:</strong> বসিলা ব্রিজ থেকে আঁটি বাজার পর্যন্ত চার লেন প্রশস্ত সড়কের উন্নয়ন কাজ।</li>
+        <li><strong>ভবিষ্যৎ এমআরটি লাইন-২:</strong> প্রস্তাবিত গাবতলী-বসিলা-কেরানীগঞ্জ মেট্রো রুট এই করিডোরকে ঢাকার দ্রুততম পাবলিক ট্রানজিটের আওতায় আনবে।</li>
+        <li><strong>সুরক্ষিত ও শান্ত পরিবেশ:</strong> শহরের কোলাহল ও দূষণ এড়িয়ে মাত্র কয়েক মিনিটে অভিজাত আবাসন ও প্রাতিষ্ঠানিক সুযোগ।</li>
+      </ul>
+    `,
+    contentEn: `
+      <p>With the Bosila Bridge and Bosila Garden City 40-foot wide primary artery directly connecting to Ati Model Town, Mohammadpur and Dhanmondi are just minutes away from Sukoon Palace.</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-clock"></i> A comfortable 10 to 12-minute drive from Ring Road or Satmasjid Road leads straight to the peaceful premises of Ati Model Town.
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">Corridor Highlights:</h4>
+      <ul>
+        <li><strong>4-Lane Expansion:</strong> Widening from Bosila Bridge to Ati Bazaar into a high-capacity roadway.</li>
+        <li><strong>Proposed MRT Line-2:</strong> Future metro transit connecting Gabtoli, Bosila, and Keraniganj.</li>
+        <li><strong>Serene Environment:</strong> Escape city pollution within minutes while maintaining instant access to elite shopping, hospitals, and schools.</li>
+      </ul>
+    `
+  },
+  'article-sports-park': {
+    badgeBn: 'টাউনশিপ সুযোগ-সুবিধা',
+    badgeEn: 'Township Amenities',
+    sourceBn: 'উৎস: আঁটি মডেল সোসাইটি মাস্টারপ্ল্যান',
+    sourceEn: 'Source: Ati Model Society Masterplan',
+    categoryBn: 'ক্যাটাগরি: ১৮০ কাঠা স্পোর্টস পার্ক ও রিভারভিউ',
+    categoryEn: 'Category: Sports Park & Riverfront',
+    titleBn: '১৮০ কাঠায় সুবিশাল সেন্ট্রাল স্পোর্টস জোন ও ৩০০ কাঠায় কমার্শিয়াল হাব',
+    titleEn: '180 Katha Central Sports Zone & 300 Katha Commercial Hub',
+    contentBn: `
+      <p>আঁটি মডেল টাউন কেবল প্লট নয়, এটি একটি সম্পূর্ণ পরিকল্পিত ইউরোপীয় ধাঁচের টাউনশিপ। এর নিজস্ব মাস্টারপ্ল্যানে ভবিষ্যৎ প্রজন্মের শারীরিক বিকাশ ও পরিবারের বিনোদনের জন্য পর্যাপ্ত উন্মুক্ত স্থান বরাদ্দ রাখা হয়েছে।</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-tree"></i> ১৮০ কাঠার সেন্ট্রাল স্পোর্টস গ্রাউন্ড ও পার্ক যা ঢাকা শহরের যেকোনো আধুনিক আবাসিক সোসাইটির তুলনায় বিরল ও অতুলনীয়।
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">টাউনশিপের বিশেষ সুবিধাসমূহ:</h4>
+      <ul>
+        <li><strong>১৮০ কাঠা স্পোর্টস পার্ক:</strong> ফুটবল মাঠ, ক্রিকেট পিচ, টেনিস কোর্ট এবং শিশুদের নিরাপদ চিলড্রেনস প্লে জোন।</li>
+        <li><strong>৩০০ কাঠার কমার্শিয়াল জোন:</strong> মেগা শপিংমল, ব্রান্ডেড সুপারশপ, ব্যাংক, রেস্তোরাঁ ও কমিউনিটি সেন্টার।</li>
+        <li><strong>বুড়িগঙ্গা রিভারভিউ ড্রাইভওয়ে:</strong> নদীর বিশুদ্ধ বাতাসে সকাল-সন্ধ্যার স্বাস্থ্যকর হাঁটার মনোরম পরিবেশ।</li>
+        <li><strong>আন্তর্জাতিক সেন্ট্রাল মসজিদ:</strong> একসাথে হাজারো মুসল্লির সালাত আদায়ের জন্য দৃষ্টিনন্দন স্থাপত্যে নির্মিত মসজিদ।</li>
+      </ul>
+    `,
+    contentEn: `
+      <p>Ati Model Town is a master-planned community developed with European standard urban zoning, allocating generous open spaces for physical vitality and family leisure.</p>
+      <div class="article-modal-highlight">
+        <i class="fa-solid fa-tree"></i> An unprecedented 180 katha central sports park and leisure zone, virtually unmatched across metropolitan residential developments.
+      </div>
+      <h4 style="color: var(--gold-light); margin: 16px 0 10px;">Exclusive Society Amenities:</h4>
+      <ul>
+        <li><strong>180 Katha Sports Park:</strong> Dedicated soccer grounds, cricket facilities, tennis courts, and secure kids playground.</li>
+        <li><strong>300 Katha Commercial District:</strong> Shopping complexes, branded grocery supershops, banks, and community halls.</li>
+        <li><strong>Buriganga Riverfront Drive:</strong> Scenic riverside walkway with unpolluted cross-breeze for morning and evening jogs.</li>
+        <li><strong>Landmark Central Mosque:</strong> Beautiful Islamic architectural landmark accommodating thousands of worshippers.</li>
+      </ul>
+    `
+  }
+};
+
+// --- 16. DEVELOPMENT BLOG CAROUSEL NAVIGATION ---
+function initDevCarousel() {
+  const devTrack = document.getElementById('devCarouselTrack');
+  const prevBtn = document.getElementById('devNavPrev');
+  const nextBtn = document.getElementById('devNavNext');
+
+  if (devTrack && prevBtn && nextBtn) {
+    prevBtn.addEventListener('click', () => {
+      const scrollAmt = devTrack.clientWidth > 600 ? 380 : 300;
+      devTrack.scrollBy({ left: -scrollAmt, behavior: 'smooth' });
+    });
+    nextBtn.addEventListener('click', () => {
+      const scrollAmt = devTrack.clientWidth > 600 ? 380 : 300;
+      devTrack.scrollBy({ left: scrollAmt, behavior: 'smooth' });
+    });
+  }
+}
+
+// --- 17. ARTICLE MODAL READER ---
+function initArticleModal() {
+  const modal = document.getElementById('articleModal');
+  const modalClose = document.getElementById('articleModalClose');
+  const badgeEl = document.getElementById('modalArticleBadge');
+  const titleEl = document.getElementById('modalArticleTitle');
+  const sourceEl = document.getElementById('modalArticleSource');
+  const catEl = document.getElementById('modalArticleCategory');
+  const contentEl = document.getElementById('modalArticleContent');
+
+  function openArticleModal(articleId) {
+    const data = DEV_ARTICLES_DATA[articleId];
+    if (!data || !modal) return;
+
+    const isBn = currentLang === 'bn';
+    if (badgeEl) badgeEl.textContent = isBn ? data.badgeBn : data.badgeEn;
+    if (titleEl) titleEl.textContent = isBn ? data.titleBn : data.titleEn;
+    if (sourceEl) sourceEl.innerHTML = `<i class="fa-solid fa-building-columns"></i> ${isBn ? data.sourceBn : data.sourceEn}`;
+    if (catEl) catEl.innerHTML = `<i class="fa-solid fa-tag"></i> ${isBn ? data.categoryBn : data.categoryEn}`;
+    if (contentEl) contentEl.innerHTML = isBn ? data.contentBn : data.contentEn;
+
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeArticleModal() {
+    if (!modal) return;
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.read-article-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const articleId = btn.getAttribute('data-article-id');
+      if (articleId) openArticleModal(articleId);
+    });
+  });
+
+  // Clicking anywhere on card opens article
+  document.querySelectorAll('.dev-article-card').forEach((card) => {
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('button')) return;
+      const articleId = card.getAttribute('data-article-id');
+      if (articleId) openArticleModal(articleId);
+    });
+  });
+
+  if (modalClose) modalClose.addEventListener('click', closeArticleModal);
+  if (modal) {
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeArticleModal();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+      closeArticleModal();
+    }
+  });
+}
+
+// --- 18. FLOATING BOOKING FORM BUTTON ---
+function initFloatingBookingButton() {
+  const floatBtn = document.getElementById('floatBookingBtn');
+  if (floatBtn) {
+    floatBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const bookingSec = document.getElementById('booking');
+      if (bookingSec) {
+        bookingSec.scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => {
+          const nameInput = document.getElementById('clientName');
+          if (nameInput) nameInput.focus();
+        }, 600);
+      }
+    });
+  }
 }
