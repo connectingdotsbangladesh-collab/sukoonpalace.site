@@ -1406,7 +1406,9 @@ function initFaqAccordion() {
   }
 }
 
-// --- 12. BOOKING FORM SUBMISSION ---
+// --- 12. BOOKING FORM SUBMISSION (CONNECTED TO GOOGLE SHEETS) ---
+const GOOGLE_SHEETS_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbx97PWHBvnZYKPG33sLVgLfJvb5Cvm0ukjThBvPb1UDZ37tsP781MZ3fHJBN1GnHcgWdw/exec';
+
 function initBookingForm() {
   const form = document.getElementById('siteVisitForm');
   const successModal = document.getElementById('successModal');
@@ -1419,16 +1421,57 @@ function initBookingForm() {
   }
 
   if (form) {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const name = document.getElementById('clientName').value.trim();
       const phone = document.getElementById('clientPhone').value.trim();
-      const unit = document.getElementById('clientUnit').value;
+      const email = document.getElementById('clientEmail')?.value.trim() || '';
+      const unit = document.getElementById('clientUnit')?.value || '';
+      const parking = document.getElementById('clientParkingReq')?.value || '';
+      const visitDateVal = visitDate ? visitDate.value : '';
+      const message = document.getElementById('clientMessage')?.value.trim() || '';
 
       if (!name || !phone) {
         alert(currentLang === 'bn' ? 'অনুগ্রহ করে আপনার নাম ও ফোন নম্বর দিন।' : 'Please enter your name and phone number.');
         return;
+      }
+
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const originalBtnHTML = submitBtn ? submitBtn.innerHTML : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = currentLang === 'bn'
+          ? '<i class="fa-solid fa-spinner fa-spin"></i> জমা দেওয়া হচ্ছে...'
+          : '<i class="fa-solid fa-spinner fa-spin"></i> Submitting...';
+      }
+
+      const payload = {
+        name,
+        phone,
+        email,
+        unit,
+        parking,
+        visitDate: visitDateVal,
+        message
+      };
+
+      try {
+        await fetch(GOOGLE_SHEETS_WEBAPP_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {
+            'Content-Type': 'text/plain;charset=utf-8'
+          },
+          body: JSON.stringify(payload)
+        });
+      } catch (err) {
+        console.error('Google Sheets submission error:', err);
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalBtnHTML;
+        }
       }
 
       // Show success modal
