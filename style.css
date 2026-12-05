@@ -1955,7 +1955,14 @@ img {
   box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
+  cursor: pointer;
   transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.dev-article-card:hover .dev-article-btn {
+  background: var(--gold-primary);
+  color: #041413;
+  border-color: var(--gold-primary);
 }
 
 .dev-article-card:hover {
