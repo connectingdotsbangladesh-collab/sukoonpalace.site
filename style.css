@@ -257,6 +257,7 @@ img {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .logo-img {
@@ -277,6 +278,7 @@ img {
   color: var(--gold-light);
   letter-spacing: 2px;
   line-height: 1.1;
+  white-space: nowrap;
 }
 
 .brand-bn {
